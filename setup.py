@@ -74,7 +74,7 @@ def main():
             "transformers==4.40.0",
             "tokenizers==0.19.1",
             "datasets==2.19.1",
-            "filelock==3.14.0",
+            "filelock==3.20.3",
             "more-itertools==9.1.0",
             "datasketch==1.5.9",
             "ftfy==6.1.1",
