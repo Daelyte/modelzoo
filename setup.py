@@ -82,7 +82,7 @@ def main():
             "Keras-Preprocessing==1.1.2",
             "scipy==1.10.1",
             "regex>=2021.8.3",
-            "nltk==3.8.1",
+            "nltk==3.9.2",
             "spacy==3.7.5",
             "matplotlib==3.4.3",
             "pyarrow==12.0.1",
